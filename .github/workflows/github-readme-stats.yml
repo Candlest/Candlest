@@ -15,8 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate stats card
-        run: node .github/stats-card.mjs
+      - name: Generate cards
+        run: node .github/cards.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

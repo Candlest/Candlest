@@ -1,30 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="262" viewBox="0 0 640 262" role="img" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif">
-<title>Candlest：95 stars，22 个公开仓库，120 followers</title>
-<rect width="640" height="262" fill="#f4f6f9"/>
-<text x="21" y="78" font-size="60" font-weight="300" fill="#2b5c7e">95</text>
-<text x="24" y="104" font-size="15" fill="#161a1d">Stars</text>
-<text x="24" y="132" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">120 followers</text>
-<text x="24" y="151" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">22 repos · 2026-12</text>
-<text x="230" y="39" font-size="15" fill="#161a1d">rigos</text>
-<rect x="392" y="29" width="180" height="10" fill="#e8edf2"/><rect x="392" y="29" width="180" height="10" fill="#2b5c7e"/>
-<text x="616" y="39" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#161a1d">31</text>
-<text x="230" y="65" font-size="15" fill="#161a1d">ClassBoard</text>
-<rect x="392" y="55" width="180" height="10" fill="#e8edf2"/><rect x="392" y="55" width="139" height="10" fill="#2b5c7e"/>
-<text x="616" y="65" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#161a1d">24</text>
-<text x="230" y="91" font-size="15" fill="#161a1d">kaiwu-semi</text>
-<rect x="392" y="81" width="180" height="10" fill="#e8edf2"/><rect x="392" y="81" width="41" height="10" fill="#2b5c7e"/>
-<text x="616" y="91" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#161a1d">7</text>
-<text x="230" y="117" font-size="15" fill="#161a1d">skip-scripts</text>
-<rect x="392" y="107" width="180" height="10" fill="#e8edf2"/><rect x="392" y="107" width="41" height="10" fill="#2b5c7e"/>
-<text x="616" y="117" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#161a1d">7</text>
-<text x="230" y="143" font-size="15" fill="#161a1d">typst-rednote</text>
-<rect x="392" y="133" width="180" height="10" fill="#e8edf2"/><rect x="392" y="133" width="35" height="10" fill="#2b5c7e"/>
-<text x="616" y="143" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="14" fill="#161a1d">6</text>
-<rect x="24.0" y="182" width="382.2" height="10" fill="#2b5c7e"/><rect x="408.2" y="182" width="122.4" height="10" fill="#64aedb"/><rect x="532.6" y="182" width="34.4" height="10" fill="#73a854"/><rect x="569.0" y="182" width="16.0" height="10" fill="#e8ab86"/><rect x="587.0" y="182" width="13.4" height="10" fill="#b77bb4"/><rect x="602.4" y="182" width="11.6" height="10" fill="#8b96a1"/>
-<rect x="24" y="207" width="9" height="9" fill="#2b5c7e"/><text x="41" y="216" font-size="14" fill="#161a1d">Python <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">64.9%</tspan></text>
-<rect x="224" y="207" width="9" height="9" fill="#64aedb"/><text x="241" y="216" font-size="14" fill="#161a1d">JavaScript <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">21.0%</tspan></text>
-<rect x="424" y="207" width="9" height="9" fill="#73a854"/><text x="441" y="216" font-size="14" fill="#161a1d">Shell <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">6.1%</tspan></text>
-<rect x="24" y="231" width="9" height="9" fill="#e8ab86"/><text x="41" y="240" font-size="14" fill="#161a1d">Rust <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">3.0%</tspan></text>
-<rect x="224" y="231" width="9" height="9" fill="#b77bb4"/><text x="241" y="240" font-size="14" fill="#161a1d">TeX <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">2.6%</tspan></text>
-<rect x="424" y="231" width="9" height="9" fill="#8b96a1"/><text x="441" y="240" font-size="14" fill="#161a1d">C++ <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#5d6670">2.3%</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="304" viewBox="0 0 420 304" role="img" font-family="'Segoe UI', -apple-system, 'PingFang SC', 'HarmonyOS Sans SC', 'Microsoft YaHei', sans-serif">
+<title>Candlest：122 stars，22 个公开仓库，120 followers</title>
+<rect width="420" height="300" fill="#f4f6f9"/>
+<text x="20" y="66" font-size="52" font-weight="300" fill="#2b5c7e">122<tspan dx="8" font-size="15" font-weight="400" fill="#161a1d">Stars</tspan></text>
+<text x="398" y="46" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5d6670">120 followers</text>
+<text x="398" y="64" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#5d6670">22 repos · 2026-12</text>
+<text x="22" y="109" font-size="14" fill="#161a1d">rigos</text>
+<rect x="176" y="100" width="184" height="8" fill="#e8edf2"/><rect x="176" y="100" width="184" height="8" fill="#2b5c7e"/>
+<text x="398" y="109" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#161a1d">31</text>
+<text x="22" y="132" font-size="14" fill="#161a1d">ClassBoard</text>
+<rect x="176" y="123" width="184" height="8" fill="#e8edf2"/><rect x="176" y="123" width="142" height="8" fill="#2b5c7e"/>
+<text x="398" y="132" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#161a1d">24</text>
+<text x="22" y="155" font-size="14" fill="#161a1d">sysu-remajor</text>
+<rect x="176" y="146" width="184" height="8" fill="#e8edf2"/><rect x="176" y="146" width="119" height="8" fill="#2b5c7e"/>
+<text x="398" y="155" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#161a1d">20</text>
+<text x="22" y="178" font-size="14" fill="#161a1d">kaiwu-semi</text>
+<rect x="176" y="169" width="184" height="8" fill="#e8edf2"/><rect x="176" y="169" width="42" height="8" fill="#2b5c7e"/>
+<text x="398" y="178" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#161a1d">7</text>
+<text x="22" y="201" font-size="14" fill="#161a1d">PEAR-eLite</text>
+<rect x="176" y="192" width="184" height="8" fill="#e8edf2"/><rect x="176" y="192" width="42" height="8" fill="#2b5c7e"/>
+<text x="398" y="201" text-anchor="end" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#161a1d">7</text>
+<rect x="22.0" y="222" width="242.0" height="8" fill="#2b5c7e"/><rect x="266.0" y="222" width="77.0" height="8" fill="#64aedb"/><rect x="345.0" y="222" width="21.1" height="8" fill="#73a854"/><rect x="368.1" y="222" width="9.4" height="8" fill="#e8ab86"/><rect x="379.6" y="222" width="7.8" height="8" fill="#b77bb4"/><rect x="389.4" y="222" width="6.6" height="8" fill="#8b96a1"/>
+<rect x="22" y="244" width="8" height="8" fill="#2b5c7e"/><text x="36" y="252" font-size="12.5" fill="#161a1d">Python <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">65%</tspan></text>
+<rect x="153" y="244" width="8" height="8" fill="#64aedb"/><text x="167" y="252" font-size="12.5" fill="#161a1d">JavaScript <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">21%</tspan></text>
+<rect x="284" y="244" width="8" height="8" fill="#73a854"/><text x="298" y="252" font-size="12.5" fill="#161a1d">Shell <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">6%</tspan></text>
+<rect x="22" y="266" width="8" height="8" fill="#e8ab86"/><text x="36" y="274" font-size="12.5" fill="#161a1d">Rust <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">3%</tspan></text>
+<rect x="153" y="266" width="8" height="8" fill="#b77bb4"/><text x="167" y="274" font-size="12.5" fill="#161a1d">TeX <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">3%</tspan></text>
+<rect x="284" y="266" width="8" height="8" fill="#8b96a1"/><text x="298" y="274" font-size="12.5" fill="#161a1d">C++ <tspan font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#5d6670">2%</tspan></text>
 </svg>
