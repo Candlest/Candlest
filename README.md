@@ -73,6 +73,15 @@
 ### 📊 Activity
 
 <p align="center">
+  <a href="https://blog.candlest.cc">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://blog.candlest.cc/card/latest-dark.svg" />
+      <img src="https://blog.candlest.cc/card/latest-light.svg" alt="Latest blog posts" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
     <img src="./profile/stats-light.svg" alt="GitHub stars and languages" />
