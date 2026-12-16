@@ -1,5 +1,5 @@
-// 生成 README 的卡片：profile/stats-*.svg（星星与语言）、profile/contributions-*.svg（贡献图）。
-// 右侧的“最近文章”卡片由博客构建生成（pure-astro-blog 的 src/lib/latest-card.ts），尺寸与 stats 相同。
+// 生成 README 的卡片：profile/stars-*.svg（星星与语言）、profile/contributions-*.svg（贡献图）。
+// 右侧的“最近文章”卡片由博客构建生成（pure-astro-blog 的 src/lib/latest-card.ts），总尺寸与 stars 相同。
 // 只读公开数据，Action 自带的 GITHUB_TOKEN 即可。请求失败时直接报错退出，保留旧卡片。
 // 本地运行：GITHUB_TOKEN=$(gh auth token) node .github/cards.mjs
 import { writeFileSync } from 'node:fs'
@@ -90,9 +90,8 @@ const langTotal = langs.reduce((sum, [, size]) => sum + size, 0)
 const month = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit' }).format(new Date())
 
 const esc = (text) => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-// gap：底部留空，README 里作为与下一张卡片的缝
-const svg = (width, height, color, title, body, gap = 0) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height + gap}" viewBox="0 0 ${width} ${height + gap}" role="img" font-family="${SANS}">
+const svg = (width, height, color, title, body) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" font-family="${SANS}">
 <title>${esc(title)}</title>
 <rect width="${width}" height="${height}" fill="${color.layer}"/>
 ${body}
@@ -100,11 +99,11 @@ ${body}
 `
 
 function renderStats(color) {
-  const W = 420
+  const W = 412
   const PAD = 22
   const full = W - PAD * 2
   const barX = 176
-  const barMax = 184
+  const barMax = 176
   const rows = top.map((repo, i) => {
     const y = 104 + i * 23
     const width = Math.max(2, Math.round((repo.stargazers_count / top[0].stargazers_count) * barMax))
@@ -123,7 +122,7 @@ function renderStats(color) {
     return rect
   })
   const legend = langs.map(([lang, size], i) => {
-    const lx = PAD + (i % 3) * 131
+    const lx = PAD + (i % 3) * 128
     const ly = barY + 30 + Math.floor(i / 3) * 22
     return `<rect x="${lx}" y="${ly - 8}" width="8" height="8" fill="${color.langs[i]}"/><text x="${lx + 14}" y="${ly}" font-size="12.5" fill="${color.text}">${esc(lang)} <tspan font-family="${MONO}" font-size="11.5" fill="${color.muted}">${Math.round((size / langTotal) * 100)}%</tspan></text>`
   })
@@ -133,7 +132,7 @@ function renderStats(color) {
 <text x="${W - PAD}" y="64" text-anchor="end" font-family="${MONO}" font-size="12" fill="${color.muted}">${repos.length} repos · ${month}</text>
 ${rows.join('\n')}
 ${strip.join('')}
-${legend.join('\n')}`, 4)
+${legend.join('\n')}`)
 }
 
 const LEVELS = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE']
@@ -169,7 +168,7 @@ ${cells.join('')}`)
 }
 
 for (const [theme, color] of Object.entries(THEMES)) {
-  writeFileSync(`profile/stats-${theme}.svg`, renderStats(color))
+  writeFileSync(`profile/stars-${theme}.svg`, renderStats(color))
   writeFileSync(`profile/contributions-${theme}.svg`, renderContributions(color))
 }
 console.log(`${stars} stars, ${repos.length} repos, ${followers} followers, ${calendar.totalContributions} contributions`)
