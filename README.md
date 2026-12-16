@@ -6,6 +6,8 @@
 
 <p align="center">生成式渲染 / 智能体强化学习算法 · 系统 · 环境</p>
 
+<p align="center">EchoVLA @ ECCV 2026</p>
+
 <p align="center">Python / Rust / Go / C++ / C# / TypeScript</p>
 
 <p align="center">
