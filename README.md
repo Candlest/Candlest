@@ -73,6 +73,13 @@
 ### 📊 Activity
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <img src="./profile/stats-light.svg" alt="GitHub stars and languages" />
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://ghchart.rshah.org/Candlest" alt="Candlest's GitHub Contribution Graph" />
 </p>
 
